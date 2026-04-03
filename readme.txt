@@ -6,8 +6,8 @@
 
 Projeto desenvolvido para a disciplina de Big Data e Inteligência Artificial da Pontifícia Universidade Católica de Goiás (PUC Goiás).
 
-Autor: Thalles Bruno G. N. dos Santos  
-Data: Abril / 2026  
+professor: Thalles Bruno G. N. dos Santos  
+Data: 03/04/2026  
 
 ---
 
